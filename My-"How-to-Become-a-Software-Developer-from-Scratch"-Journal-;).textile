@@ -45,6 +45,7 @@ The Wed Development route that I'm learning can be divided into two main aspects
    NodeJs (platform)
    MongoDB (database)
 
+How to schedule to cover these topics will be up to you.
 This plan is naturally not absolute, I might change it along the way as I dig deeper into the route.
 
 ***
