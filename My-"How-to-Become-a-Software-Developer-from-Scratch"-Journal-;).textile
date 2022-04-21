@@ -32,3 +32,8 @@ Java
 Python
 NodeJs (platform)
 MongoDB (database)
+
+This plan is ofc temporary, I might change it along the way as I dig deeper into the route.
+
+***
+
