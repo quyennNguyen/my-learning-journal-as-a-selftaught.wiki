@@ -1,9 +1,20 @@
 *APPETIZER*
-bq. When you don't know where to start, Google and Youtube are where to go. You can literally google or youtube the silliest thing.
+When you don't know where to start, Google and Youtube are where to go. You can literally google or youtube the silliest thing.
 Start with "How to Become a Software Developer".
 I found these youtube videos pretty inspiring:
 https://youtu.be/V1PdbnuPMi8
 https://youtu.be/hOqOj85jvn0
-Having a clear study plan is crucial.
+To start, these are some websites I use:
+https://www.w3schools.com/
+https://www.udemy.com/
+There are other well-known sites to support learning tech-related fields:
+https://www.freecodecamp.org/learn/
+https://www.codecademy.com/
+One book that I've been using since attending school for basics of Computer Science:
+[Computer Science Illuminated.pdf](https://github.com/quyennNguyen/learningExperience/files/8527263/Computer.Science.Illuminated.pdf) (this is not the eact version of what school taught me, but I found this free pdf file in older version)
+I will be listing more sources as I go along the way.
 
 ***
+
+
+
