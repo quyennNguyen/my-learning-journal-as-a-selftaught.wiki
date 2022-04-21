@@ -1,27 +1,39 @@
+*WHAT YOU NEED*
+
 When you don't know where to start, Google and Youtube are where to go.
 Start with "How to Become a Software Developer".
 I found these youtube videos pretty inspiring:
 https://youtu.be/V1PdbnuPMi8
 https://youtu.be/hOqOj85jvn0
 
-Some websites I use:
+Some websites that I currently use:
 https://www.w3schools.com/
 https://www.udemy.com/
 There are other well-known sites to support learning tech-related fields:
 https://www.freecodecamp.org/learn/
 https://www.codecademy.com/
 
-One book that I've been using since attending school for basics of Computer Science:
+One book that I've been using since attending school:
 [Computer Science Illuminated.pdf] (https://github.com/quyennNguyen/learningExperience/files/8527263/Computer.Science.Illuminated.pdf)
-This is not the exact version of what school taught me, but I found this free pdf file in an older version
+This book is not the exact version of what school provided me, but I found this free pdf file of an older version which is old but still greatly informative.
 
 I will be listing more sources as I go along the way.
 
 ***
 
+*STUDY PLAN*
+
 Having a clear study plan can be very crucial.
 Depending on your specialty, preference, research,..., the study plan might vary.
-For me, I'm planning to pursue Web Development route, which can be divided into two main aspects:
+For me, I'm planning to pursue Web Development route.
+There are two aspects that I think we should go through:
+
+* _How the Computer System Works:_
+This is where we learn the basics of Computer Science.
+The book that I mentioned above, [Computer Science Illuminated.pdf], gives you a pretty strong foundation of what you need to know.
+* _The Applications of Computer:_
+This is where we use computer as a tool to solve real-world problems.
+The Wed Development route that I'm learning can be divided into two main aspects:
 # FRONT END:
 HTML
 CSS
@@ -33,7 +45,7 @@ Python
 NodeJs (platform)
 MongoDB (database)
 
-This plan is ofc temporary, I might change it along the way as I dig deeper into the route.
+This plan is naturally not absolute, I might change it along the way as I dig deeper into the route.
 
 ***
 
