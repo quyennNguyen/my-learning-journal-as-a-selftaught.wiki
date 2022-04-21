@@ -34,12 +34,12 @@ The book that I mentioned above, [Computer Science Illuminated.pdf], gives you a
 * _The Applications of Computer:_
 This is where we use computer as a tool to solve real-world problems.
 The Wed Development route that I'm learning can be divided into two main aspects:
-# FRONT END:
+ # FRONT END:
 HTML
 CSS
 Javascript
 React (framework)
-# BACK END:
+ # BACK END:
 Java
 Python
 NodeJs (platform)
