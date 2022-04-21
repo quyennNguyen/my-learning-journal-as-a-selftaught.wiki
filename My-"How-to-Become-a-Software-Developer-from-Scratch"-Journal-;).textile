@@ -34,16 +34,16 @@ The book that I mentioned above, [Computer Science Illuminated.pdf], gives you a
 * _The Applications of Computer:_
 This is where we use computer as a tool to solve real-world problems.
 The Wed Development route that I'm learning can be divided into two main aspects:
- # FRONT END:
-HTML
-CSS
-Javascript
-React (framework)
- # BACK END:
-Java
-Python
-NodeJs (platform)
-MongoDB (database)
+   1. _FRONT END:_
+   HTML
+   CSS
+   Javascript
+   React (framework)
+   2. _BACK END:_
+   Java
+   Python
+   NodeJs (platform)
+   MongoDB (database)
 
 This plan is naturally not absolute, I might change it along the way as I dig deeper into the route.
 
