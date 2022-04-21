@@ -23,12 +23,12 @@ Having a clear study plan can be very crucial.
 Depending on your specialty, preference, research,..., the study plan might vary.
 For me, I'm planning to pursue Web Development route, which can be divided into two main aspects:
 # FRONT END:
-* HTML
-* CSS
-* Javascript
-* React (framework)
+HTML
+CSS
+Javascript
+React (framework)
 # BACK END:
-* Java
-* Python
-* NodeJs (platform)
-* MongoDB (database)
+Java
+Python
+NodeJs (platform)
+MongoDB (database)
