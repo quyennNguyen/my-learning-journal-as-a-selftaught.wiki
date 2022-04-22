@@ -1,41 +1,35 @@
-*WHAT YOU NEED*
+*WHERE TO START?*
 
 When you don't know where to start, Google and Youtube are where to go.
-Start with "How to Become a Software Developer".
-I found these youtube videos pretty inspiring:
+I started with a simple search, "How to Become a Software Developer".
+The youtube videos that I found pretty inspiring:
 https://youtu.be/V1PdbnuPMi8
 https://youtu.be/hOqOj85jvn0
 
-Some websites that I currently use:
+*RESOURCES*
+
+Some websites that I usually use for more information:
 https://www.w3schools.com/
 https://www.udemy.com/
-There are other well-known sites to support learning tech-related fields:
 https://www.freecodecamp.org/learn/
-https://www.codecademy.com/
 
-One book that I've been using since attending school:
-[Computer Science Illuminated.pdf] (https://github.com/quyennNguyen/learningExperience/files/8527263/Computer.Science.Illuminated.pdf)
-This book is not the exact version of what school provided me, but I found this free pdf file of an older version which is old but still greatly informative.
+*WHAT TO LEARN?*
 
-I will be listing more sources as I go along the way.
-
-***
-
-*STUDY PLAN*
-
-Having a clear study plan can be very crucial.
-Depending on your specialty, preference, research,..., the study plan might vary.
-For me, I'm planning to pursue Web Development route.
-There are two aspects that I think we should go through:
+Having a clear study plan can be very crucial. Depending on your specialty, preference,..., the study plan might vary.
+For me, I'm planning to pursue the Web Development route as it interests me the most as a beginner.
+Generally, there are two main categories:
 
 * _How the Computer System Works:_
-This is where we learn the basics of Computer Science.
-The book that I mentioned above, [Computer Science Illuminated.pdf], gives you a pretty strong foundation of what you need to know.
+One book that I've been using:
+[Computer Science Illuminated.pdf] (https://github.com/quyennNguyen/learningExperience/files/8527263/Computer.Science.Illuminated.pdf)
+This book provides me with the basics/foundation of Computer Science, which I think is very fundamental for every tech-related field.
+This is not the exact version of the book I learned in school, but I found this free pdf file of its older version, which is quite outdated but still greatly informative.
+
 * _The Applications of Computer:_
-This is where we use computer as a tool to solve real-world problems.
-The Wed Development route that I'm learning can be divided into two main aspects:
+This is where I learn how to use the computer as a tool to solve real-world problems.
+Generally, the Wed Development route can be divided into two main aspects:
    1. _FRONT END:_
-   HTML
+   HTML (https://youtu.be/kUMe1FH4CHE)
    CSS
    Javascript
    React (framework)
@@ -44,9 +38,3 @@ The Wed Development route that I'm learning can be divided into two main aspects
    Python
    NodeJs (platform)
    MongoDB (database)
-
-How to schedule to cover these topics will be up to you.
-This plan is naturally not absolute, I might change it along the way as I dig deeper into the route.
-
-***
-
