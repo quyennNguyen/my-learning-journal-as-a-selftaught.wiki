@@ -8,15 +8,6 @@
 
 ***
 
-# *RESOURCES*
-
-#### Some websites that I usually use for more information:
-* https://www.w3schools.com/
-* https://www.freecodecamp.org/learn/
-* https://www.udemy.com/
-
-***
-
 # *WHAT TO LEARN?*
 
 #### Having a clear study plan can be very crucial. Depending on your specialty, preference,..., the study plan might vary. For me, I'm planning to pursue the Web Development route as it interests me the most as a beginner.
@@ -40,3 +31,16 @@
    * Python
    * NodeJs
    * MongoDB
+
+***
+
+# *RESOURCES*
+
+#### Genric information:
+* https://www.w3schools.com/
+* https://www.freecodecamp.org/learn/
+* https://www.udemy.com/
+#### HTML:
+https://youtu.be/kUMe1FH4CHE
+https://developer.mozilla.org/en-US/docs/Web/HTML
+Google Chrome Extension: HTML5 Outliner
