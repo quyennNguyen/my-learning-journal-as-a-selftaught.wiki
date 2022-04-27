@@ -36,7 +36,7 @@
 
 # *RESOURCES*
 
-#### Genric information:
+#### Generic information:
 * https://www.w3schools.com/
 * https://www.freecodecamp.org/learn/
 * https://www.udemy.com/
