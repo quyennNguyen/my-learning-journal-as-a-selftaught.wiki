@@ -1,6 +1,6 @@
 # *WHERE TO START?*
 
-### When you don't know where to start, Google or Youtube is a way to go. I started with a simple search, "How to Become a Software Developer".
+##### When you don't know where to start, Google or Youtube is a way to go. I started with a simple search, "How to Become a Software Developer".
 ### The youtube videos that I found pretty inspiring:
 * https://youtu.be/V1PdbnuPMi8
 * https://youtu.be/hOqOj85jvn0
@@ -32,10 +32,6 @@
 ### Generally, the Wed Development route can be divided into two main aspects:
 1. FRONT END:
    * HTML
-https://youtu.be/kUMe1FH4CHE
-<br>
-https://developer.mozilla.org/en-US/docs/Web/HTML
-Google Chrome extension: HTML5 Outliner)
    * CSS
    * Javascript
    * React
