@@ -11,8 +11,8 @@ https://youtu.be/s9iPo9YMU70
 
 Some websites that I usually use for more information:
 https://www.w3schools.com/
-https://www.udemy.com/
 https://www.freecodecamp.org/learn/
+https://www.udemy.com/
 
 *WHAT TO LEARN?*
 
