@@ -31,8 +31,8 @@ This is where I learn how to use the computer as a tool to solve real-world prob
 Generally, the Wed Development route can be divided into two main aspects:
    1. _FRONT END:_
    HTML
-               https://youtu.be/kUMe1FH4CHE
-               Google Chrome extension: HTML5 Outliner
+   (resources: https://youtu.be/kUMe1FH4CHE
+               Google Chrome extension: HTML5 Outliner)
    CSS
    Javascript
    React (framework)
