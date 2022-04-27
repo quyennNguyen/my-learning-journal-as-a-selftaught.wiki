@@ -41,6 +41,8 @@
 * https://www.freecodecamp.org/learn/
 * https://www.udemy.com/
 #### HTML:
-https://youtu.be/kUMe1FH4CHE
-https://developer.mozilla.org/en-US/docs/Web/HTML
-Google Chrome Extension: HTML5 Outliner
+* https://youtu.be/kUMe1FH4CHE
+* https://developer.mozilla.org/en-US/docs/Web/HTML
+* Google Chrome Extension: HTML5 Outliner
+
+***
