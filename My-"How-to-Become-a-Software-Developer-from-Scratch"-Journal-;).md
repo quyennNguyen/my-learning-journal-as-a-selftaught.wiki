@@ -32,8 +32,9 @@
 ### Generally, the Wed Development route can be divided into two main aspects:
 1. FRONT END:
    * HTML
-   > resources: https://youtu.be/kUMe1FH4CHE
-               Google Chrome extension: HTML5 Outliner)
+> https://youtu.be/kUMe1FH4CHE
+> https://developer.mozilla.org/en-US/docs/Web/HTML
+> Google Chrome extension: HTML5 Outliner)
    * CSS
    * Javascript
    * React
